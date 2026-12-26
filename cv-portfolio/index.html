@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Elaa Ameri</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Fond décoratif -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Barre de navigation -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#accueil" class="nav-logo">ElaaAmeri<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" type="button"
+              aria-label="Basculer le mode sombre">🌙</button>
+        <a href="../index.html" class="home-link" aria-label="Retour à la page d'accueil">
+        <span aria-hidden="true">←</span>
+        </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Accueil / présentation ===== -->
+    <section id="accueil" class="hero">
+      <div class="hero-text">
+        <p class="hero-greeting">Bonjour, je suis</p>
+        <h1>Elaa Ameri</h1>
+        <p class="hero-role">Étudiante en Informatique De Gestion · </p>
+        <p class="hero-desc">
+          Étudiante en deuxième année Licence en Informatique de Gestion à l'ESEN Manouba, je m'intéresse particulièrement à la communication digitale, au design et au développement web.
+
+Créative, curieuse et motivée, j'aime donner vie aux idées à travers la création de contenu, les visuels et les projets numériques.
+        </p>
+        <div class="hero-actions">
+          <a href="#projets" class="btn btn-ghost">Voir mes projets</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/IMG.jpg" alt="Portrait d'Elaa Ameri" width="260" height="260">
+      </figure>
+    </section>
+
+    <!-- ===== Formation ===== -->
+    <section id="formation" class="section">
+      <h2 class="section-title">Formation</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-date">2025 — 2027</span>
+          <h3>Licence en Informatique De Gestion </h3>
+          <p>ESEN — École Supérieure de l'Économie Numérique, La Manouba.</p>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-date">2025</span>
+          <h3>Baccalauréat Economie et gestion</h3>
+          <p>Lycée Hamouda Becha, Manouba. Mention assez Bien.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Expériences ===== -->
+    <section id="experiences" class="section">
+      <h2 class="section-title">Expérience Sociable et Club</h2>
+      <div class="cards">
+        
+        <article class="card">
+          <h3>Résponsable Communication</h3>
+          <p class="card-meta">Club Joker ESEN · 2026 — 2027</p>
+          <p>Création des visuels et gestion de la page du club.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Compétences ===== -->
+    <section id="competences" class="section">
+      <h2 class="section-title">Compétences</h2>
+      <ul class="skills" id="skillsList">
+        <li class="skill">
+          <span class="skill-name">HTML5 &amp; sémantique</span>
+          <div class="skill-bar"><span class="skill-fill" data-level="90"></span></div>
+        </li>
+        <li class="skill">
+          <span class="skill-name">CSS3 (Flexbox, Grid)</span>
+          <div class="skill-bar"><span class="skill-fill" data-level="85"></span></div>
+        </li>
+        <li class="skill">
+          <span class="skill-name">JavaScript (DOM, événements)</span>
+          <div class="skill-bar"><span class="skill-fill" data-level="78"></span></div>
+        </li>
+        <li class="skill">
+          <span class="skill-name">Responsive design</span>
+          <div class="skill-bar"><span class="skill-fill" data-level="82"></span></div>
+        </li>
+        <li class="skill">
+          <span class="skill-name">Git &amp; GitHub</span>
+          <div class="skill-bar"><span class="skill-fill" data-level="70"></span></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Projets ===== -->
+    <section id="projets" class="section">
+      <h2 class="section-title">Projets</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>To-Do List</h3>
+          <p>Application de gestion de tâches .</p>
+          <a class="card-link" href="../todo-list/index.html">Voir le projet →</a>
+        </article>
+        <article class="card">
+          <h3>Site Restaurant</h3>
+          <p>Site vitrine responsive .</p>
+          <a class="card-link" href="../restaurant/index.html">Voir le projet →</a>
+        </article>
+        <article class="card">
+          <h3>Pierre–Feuille–Ciseaux</h3>
+          <p>Jeu interactif contre l'ordinateur .</p>
+          <a class="card-link" href="../pierre-feuille-ciseaux/index.html">Voir le projet →</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026–2027 · Elaa Ameri · ESEN La Manouba</p>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="backToTop" class="back-to-top" type="button"
+          aria-label="Retour en haut">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

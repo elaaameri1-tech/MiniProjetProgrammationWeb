@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List — Mes tâches</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bouton retour à l'accueil -->
+  <a href="../index.html" class="home-link" aria-label="Retour à la page d'accueil">
+    <span aria-hidden="true">←</span> 
+  </a>
+
+  <!-- Fond décoratif -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="app">
+    <header class="app-header">
+      <h1>✅ Ma To-Do List</h1>
+      <p class="app-subtitle">Organisez votre journée, une tâche à la fois.</p>
+    </header>
+
+    <!-- Formulaire d'ajout -->
+    <form id="taskForm" class="task-form" novalidate>
+      <label for="taskInput" class="sr-only">Nouvelle tâche</label>
+      <input type="text" id="taskInput" name="taskInput"
+             placeholder="Ajouter une tâche..." autocomplete="off" maxlength="120">
+      <button type="submit" class="btn btn-primary">Ajouter</button>
+    </form>
+    <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+
+    <!-- Filtres -->
+    <nav class="filters" aria-label="Filtres des tâches">
+      <button type="button" class="filter-btn active" data-filter="all">Toutes</button>
+      <button type="button" class="filter-btn" data-filter="active">Actives</button>
+      <button type="button" class="filter-btn" data-filter="completed">Terminées</button>
+    </nav>
+
+    <!-- Liste des tâches -->
+    <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+    <!-- État vide -->
+    <p id="emptyState" class="empty-state" hidden>
+      ✨ Aucune tâche pour le moment. Ajoutez-en une !
+    </p>
+
+    <!-- Pied de liste -->
+    <footer class="task-footer">
+      <span id="remainingCount" class="remaining">0 tâche restante</span>
+      <button type="button" id="clearCompleted" class="btn-link">Supprimer les terminées</button>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

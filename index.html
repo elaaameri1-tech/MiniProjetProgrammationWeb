@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP Web — Portfolio de projets</title>
+  <style>
+    :root {
+      --pink-50:  #fff5f8;
+      --pink-100: #ffe4ec;
+      --pink-200: #ffc9d9;
+      --pink-300: #f9a8c0;
+      --pink-400: #f4729a;
+      --pink-500: #ec4899;
+      --pink-600: #db2777;
+      --text:      #3f2a35;
+      --text-muted:#6b4c57;
+      --white:     #ffffff;
+      --shadow:    0 4px 20px rgba(236, 72, 153, 0.08);
+      --shadow-lg: 0 12px 32px rgba(236, 72, 153, 0.14);
+      --radius:    16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.6;
+      position: relative;
+      overflow-x: hidden;
+      background: linear-gradient(165deg, #fff0f5 0%, #ffe4ec 40%, #fff5f8 100%);
+    }
+
+    /* ===== Special Background ===== */
+    .bg-orbs {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.55;
+      animation: float 18s ease-in-out infinite;
+    }
+
+    .orb-1 {
+      width: 420px;
+      height: 420px;
+      background: #f9a8c0;
+      top: -120px;
+      left: -80px;
+      animation-delay: 0s;
+    }
+
+    .orb-2 {
+      width: 320px;
+      height: 320px;
+      background: #f4729a;
+      top: 35%;
+      right: -100px;
+      animation-delay: -6s;
+      animation-duration: 22s;
+    }
+
+    .orb-3 {
+      width: 280px;
+      height: 280px;
+      background: #ec4899;
+      bottom: -60px;
+      left: 20%;
+      animation-delay: -12s;
+      animation-duration: 20s;
+      opacity: 0.4;
+    }
+
+    .orb-4 {
+      width: 200px;
+      height: 200px;
+      background: #ffc9d9;
+      top: 15%;
+      left: 45%;
+      animation-delay: -4s;
+      animation-duration: 16s;
+      opacity: 0.5;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translate(0, 0) scale(1);
+      }
+      33% {
+        transform: translate(30px, -40px) scale(1.05);
+      }
+      66% {
+        transform: translate(-20px, 25px) scale(0.95);
+      }
+    }
+
+    /* Soft grain overlay for extra depth */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #f9a8c0 0%, #f4729a 45%, #ec4899 100%);
+      color: var(--white);
+      padding: 3.5rem 1.5rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(236, 72, 153, 0.2);
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.28) 0%, transparent 50%),
+                  radial-gradient(circle at 80% 70%, rgba(255,255,255,0.15) 0%, transparent 45%);
+      pointer-events: none;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+      position: relative;
+    }
+
+    header p {
+      opacity: 0.95;
+      font-size: 1.08rem;
+      font-weight: 400;
+      position: relative;
+    }
+
+    /* Main */
+    main {
+      flex: 1;
+      max-width: 1100px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3rem;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* Cards */
+    .card {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.6rem;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid rgba(249, 168, 192, 0.45);
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .card:hover,
+    .card:focus {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--pink-300);
+      background: rgba(255, 255, 255, 0.95);
+      outline: none;
+    }
+
+    .card .icon {
+      font-size: 2.1rem;
+      display: block;
+      margin-bottom: 0.75rem;
+      line-height: 1;
+    }
+
+    .card h2 {
+      font-size: 1.18rem;
+      font-weight: 650;
+      margin-bottom: 0.45rem;
+      color: var(--pink-600);
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      flex-grow: 1;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1.75rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      border-top: 1px solid rgba(249, 168, 192, 0.35);
+      background: rgba(255, 245, 248, 0.7);
+      backdrop-filter: blur(8px);
+    }
+
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      .orb {
+        animation: none;
+      }
+      .card {
+        transition: none;
+      }
+      .card:hover,
+      .card:focus {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Special floating background orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <header>
+    <h1>Elaa Ameri</h1>
+    <p>Étudiante — ESEN La Manouba · TP Programmation Web</p>
+  </header>
+
+  <main>
+    <p class="intro">Voici les mini-projets réalisés dans le cadre du TP de Programmation Web.</p>
+
+    <section class="grid" aria-label="Liste des projets">
+      <a class="card" href="cv-portfolio/index.html">
+        <span class="icon" aria-hidden="true">📄</span>
+        <h2>CV / Portfolio</h2>
+        <p>CV d'une page avec navigation par ancres, mode sombre et formulaire validé.</p>
+      </a>
+
+      <a class="card" href="restaurant/index.html">
+        <span class="icon" aria-hidden="true">🍽️</span>
+        <h2>Site Restaurant</h2>
+        <p>Site vitrine avec carte des plats en Grid, menu hamburger et réservation.</p>
+      </a>
+
+      <a class="card" href="todo-list/index.html">
+        <span class="icon" aria-hidden="true">✅</span>
+        <h2>To-Do List</h2>
+        <p>Gestion de tâches avec localStorage, filtres et compteur.</p>
+      </a>
+
+      <a class="card" href="convertisseur/index.html">
+        <span class="icon" aria-hidden="true">🔄</span>
+        <h2>Convertisseur d'unités</h2>
+        <p>Longueur, masse, température avec inversion et gestion d'erreurs.</p>
+      </a>
+
+      <a class="card" href="pierre-feuille-ciseaux/index.html">
+        <span class="icon" aria-hidden="true">✊</span>
+        <h2>Pierre–Feuille–Ciseaux</h2>
+        <p>Jeu contre l'ordinateur avec scores, historique et première à 5 points.</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026–2027 · Elaa Ameri · ESEN La Manouba</p>
+  </footer>
+</body>
+</html>

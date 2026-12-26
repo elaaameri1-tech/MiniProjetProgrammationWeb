@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bouton retour à l'accueil -->
+  <a href="../index.html" class="home-link" aria-label="Retour à la page d'accueil">
+    <span aria-hidden="true">←</span>  </a>
+
+  <!-- Fond décoratif -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="app">
+    <header class="app-header">
+      <h1>🔄 Convertisseur d'unités</h1>
+      <p class="app-subtitle">Convertissez longueurs, masses et températures en un clin d'œil.</p>
+    </header>
+
+    <!-- Catégories -->
+    <nav class="categories" aria-label="Catégories de conversion">
+      <button type="button" class="cat-btn active" data-category="length">📏 Longueur</button>
+      <button type="button" class="cat-btn" data-category="mass">⚖️ Masse</button>
+      <button type="button" class="cat-btn" data-category="temperature">🌡️ Température</button>
+      <button type="button" class="cat-btn" data-category="currency">💱 Devises</button>
+    </nav>
+
+    <!-- Carte du convertisseur -->
+    <section class="converter" aria-live="polite">
+      <div class="field-group">
+        <label for="valueInput">Valeur à convertir</label>
+        <input type="number" id="valueInput" name="valueInput"
+               placeholder="Ex : 100" step="any" inputmode="decimal" autocomplete="off">
+      </div>
+
+      <div class="units-row">
+        <div class="field-group">
+          <label for="fromUnit">De</label>
+          <select id="fromUnit" name="fromUnit"></select>
+        </div>
+
+        <button type="button" id="swapBtn" class="swap-btn"
+                aria-label="Inverser les unités" title="Inverser les unités">
+          ⇄
+        </button>
+
+        <div class="field-group">
+          <label for="toUnit">Vers</label>
+          <select id="toUnit" name="toUnit"></select>
+        </div>
+      </div>
+
+      <p id="errorMsg" class="error-msg" role="alert" aria-live="polite"></p>
+
+      <div class="result" id="resultBox">
+        <span class="result-label">Résultat</span>
+        <output id="resultValue" class="result-value" for="valueInput fromUnit toUnit">—</output>
+      </div>
+    </section>
+
+    <p class="hint">💡 Astuce : cliquez sur ⇄ pour inverser les unités.</p>
+    <p class="hint hint-small">Taux de change indicatifs — mis à jour manuellement.</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

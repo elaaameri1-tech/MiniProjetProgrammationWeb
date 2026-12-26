@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre–Feuille–Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bouton retour à l'accueil -->
+  <a href="../index.html" class="home-link" aria-label="Retour à la page d'accueil">
+    <span aria-hidden="true">←</span>
+  </a>
+
+  <!-- Fond décoratif -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="app">
+    <header class="app-header">
+      <h1>✊✋✌️ Pierre–Feuille–Ciseaux</h1>
+      <p class="app-subtitle">Premier à 5 points remporte la partie !</p>
+    </header>
+
+    <!-- Scores -->
+    <section class="scoreboard" aria-label="Tableau des scores">
+      <div class="score-card player">
+        <span class="score-label">Vous</span>
+        <span class="score-value" id="playerScore">0</span>
+      </div>
+      <div class="score-vs" aria-hidden="true">VS</div>
+      <div class="score-card computer">
+        <span class="score-label">Ordinateur</span>
+        <span class="score-value" id="computerScore">0</span>
+      </div>
+    </section>
+
+    <!-- Arène -->
+    <section class="arena" aria-live="polite">
+      <div class="choice-display">
+        <div class="choice-box">
+          <span class="choice-label">Vous</span>
+          <span class="choice-emoji" id="playerChoice">❔</span>
+        </div>
+        <div class="choice-box">
+          <span class="choice-label">Ordinateur</span>
+          <span class="choice-emoji" id="computerChoice">❔</span>
+        </div>
+      </div>
+      <p class="result-message" id="resultMessage">Choisissez votre coup !</p>
+    </section>
+
+    <!-- Boutons de choix -->
+    <section class="choices" aria-label="Choisir un coup">
+      <button type="button" class="choice-btn" data-choice="rock"
+              aria-label="Pierre">
+        <span class="choice-emoji" aria-hidden="true">✊</span>
+        <span class="choice-name">Pierre</span>
+      </button>
+      <button type="button" class="choice-btn" data-choice="paper"
+              aria-label="Feuille">
+        <span class="choice-emoji" aria-hidden="true">✋</span>
+        <span class="choice-name">Feuille</span>
+      </button>
+      <button type="button" class="choice-btn" data-choice="scissors"
+              aria-label="Ciseaux">
+        <span class="choice-emoji" aria-hidden="true">✌️</span>
+        <span class="choice-name">Ciseaux</span>
+      </button>
+    </section>
+
+    <!-- Bouton réinitialiser -->
+    <div class="reset-row">
+      <button type="button" id="resetBtn" class="btn btn-primary">
+        🔄 Réinitialiser
+      </button>
+    </div>
+
+    <!-- Historique -->
+    <section class="history-section" aria-label="Historique des manches">
+      <h2 class="history-title">Historique</h2>
+      <ul id="historyList" class="history-list"></ul>
+      <p id="historyEmpty" class="history-empty">Aucune manche jouée pour le moment.</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

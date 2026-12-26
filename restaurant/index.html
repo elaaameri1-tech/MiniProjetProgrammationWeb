@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Rose Sucrée — Saveurs & Douceur</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bouton retour à l'accueil -->
+  <a href="../index.html" class="home-link" aria-label="Retour à la page d'accueil">
+    <span aria-hidden="true">←</span> 
+  </a>
+
+  <!-- Fond décoratif -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#accueil" class="nav-logo">Rose<span>Sucrée</span></a>
+
+      <button id="menuToggle" class="menu-toggle" type="button"
+              aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#specialites">Spécialités</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#avis">Avis</a></li>
+        <li><a href="#apropos">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Accueil ===== -->
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <p class="hero-tag">✦ Pâtisserie &amp; Salon de thé ✦</p>
+        <h1>Des saveurs qui <em>ravissent</em> le cœur</h1>
+        <p class="hero-desc">
+          Un lieu chaleureux où chaque bouchée raconte une histoire.
+          Découvrez nos créations artisanales, préparées avec passion
+          chaque matin.
+        </p>
+        <div class="hero-actions">
+          <a href="#carte" class="btn btn-primary">Découvrir la carte</a>
+          <a href="#apropos" class="btn btn-ghost">Notre histoire</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Carte ===== -->
+    <section id="carte" class="section">
+      <h2 class="section-title">Notre carte</h2>
+      <p class="section-intro">Une sélection de nos meilleures créations, à savourer sur place ou à emporter.</p>
+
+      <div class="menu-grid">
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🍰</div>
+          <h3>Fraisier du jardin</h3>
+          <p>Génoise moelleuse, crème mousseline, fraises fraîches.</p>
+          <span class="dish-price">12,500 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🥐</div>
+          <h3>Croissant pur beurre</h3>
+          <p>Feuilletage croustillant, préparé chaque matin.</p>
+          <span class="dish-price">2,000 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🧁</div>
+          <h3>Cupcake framboise</h3>
+          <p>Muffin vanillé, glaçage rose, éclats de framboises.</p>
+          <span class="dish-price">3,000 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">☕</div>
+          <h3>Cappuccino signature</h3>
+          <p>Café arabica, mousse de lait onctueuse, cacao amer.</p>
+          <span class="dish-price">4,200 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🍓</div>
+          <h3>Tarte aux fraises</h3>
+          <p>Pâte sablée, crème pâtissière légère, fraises fraîches.</p>
+          <span class="dish-price">7,000 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🥧</div>
+          <h3>Cheesecake fruits rouges</h3>
+          <p>Base spéculoos, cream cheese, coulis de fruits rouges.</p>
+          <span class="dish-price">12,000 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🍮</div>
+          <h3>Crème brûlée</h3>
+          <p>Crème vanille onctueuse, caramel craquant.</p>
+          <span class="dish-price">8,500 DT</span>
+        </article>
+
+        <article class="dish">
+          <div class="dish-icon" aria-hidden="true">🧋</div>
+          <h3>Thé matcha latte</h3>
+          <p>Matcha japonais, lait d'amande, touche de miel.</p>
+          <span class="dish-price">6,500 DT</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Spécialités ===== -->
+    <section id="specialites" class="section section-alt">
+      <h2 class="section-title">Nos spécialités</h2>
+      <p class="section-intro">Trois créations signatures qui font la renommée de Rose Sucrée.</p>
+
+      <div class="specialties-grid">
+        <article class="specialty">
+          <div class="specialty-badge">⭐ Signature</div>
+          <div class="specialty-icon" aria-hidden="true">🍰</div>
+          <h3>Le Fraisier Rose</h3>
+          <p>Notre création la plus célèbre : génoise aérienne, crème mousseline à la vanille de Madagascar et fraises fraîches de saison.</p>
+          <span class="specialty-price">14,500 DT</span>
+        </article>
+
+        <article class="specialty">
+          <div class="specialty-badge">🏆 Best-seller</div>
+          <div class="specialty-icon" aria-hidden="true">🥧</div>
+          <h3>Cheesecake Royal</h3>
+          <p>Base spéculoos croustillante, cream cheese onctueux, coulis de fruits rouges maison.</p>
+          <span class="specialty-price">12,000 DT</span>
+        </article>
+
+        <article class="specialty">
+          <div class="specialty-badge">💝 Nouveauté</div>
+          <div class="specialty-icon" aria-hidden="true">🍫</div>
+          <h3>Fondant Cœur Coulant</h3>
+          <p>Chocolat noir 70%, cœur fondant, éclats de noisettes torréfiées.</p>
+          <span class="specialty-price">9,500 DT</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Galerie ===== -->
+    <section id="galerie" class="section">
+      <h2 class="section-title">Galerie</h2>
+      <p class="section-intro">Un aperçu de l'ambiance et de nos créations.</p>
+
+      <div class="gallery">
+        <figure class="gallery-item">
+          <div class="gallery-visual" aria-hidden="true">🌸</div>
+          <figcaption>Notre salon</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-visual" aria-hidden="true">🍰</div>
+          <figcaption>Fraisier signature</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-visual" aria-hidden="true">☕</div>
+          <figcaption>Cappuccino maison</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-visual" aria-hidden="true">🧁</div>
+          <figcaption>Cupcakes du jour</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-visual" aria-hidden="true">🍓</div>
+          <figcaption>Tarte aux fraises</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-visual" aria-hidden="true">🍮</div>
+          <figcaption>Crème brûlée</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Avis ===== -->
+    <section id="avis" class="section section-alt">
+      <h2 class="section-title">Ce que disent nos clients</h2>
+      <p class="section-intro">Des témoignages qui nous réchauffent le cœur.</p>
+
+      <div class="reviews">
+        <article class="review">
+          <div class="review-stars" aria-label="5 étoiles sur 5">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">« Un cadre magnifique et des pâtisseries divines. Le fraisier est un pur délice ! »</p>
+          <footer class="review-author">
+            <span class="review-avatar" aria-hidden="true">👩</span>
+            <div>
+              <strong>Salma B.</strong>
+              <span>Cliente fidèle</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review">
+          <div class="review-stars" aria-label="5 étoiles sur 5">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">« L'accueil est chaleureux, le service impeccable. Une adresse incontournable à La Manouba. »</p>
+          <footer class="review-author">
+            <span class="review-avatar" aria-hidden="true">👨</span>
+            <div>
+              <strong>Karim T.</strong>
+              <span>Habitué du dimanche</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review">
+          <div class="review-stars" aria-label="5 étoiles sur 5">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">« Des saveurs authentiques et raffinées. Le cheesecake est à tomber par terre ! »</p>
+          <footer class="review-author">
+            <span class="review-avatar" aria-hidden="true">👩‍🦰</span>
+            <div>
+              <strong>Ines M.</strong>
+              <span>Food blogueuse</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== À propos ===== -->
+    <section id="apropos" class="section">
+      <div class="about">
+        <div class="about-text">
+          <h2 class="section-title">À propos</h2>
+          <p>
+            <strong>Rose Sucrée</strong> est née d'une passion : créer des
+            instants de douceur autour d'une table. Depuis 2018, notre
+            équipe prépare chaque jour des pâtisseries artisanales à partir
+            d'ingrédients frais, locaux et soigneusement choisis.
+          </p>
+          <p>
+            Nos recettes s'inspirent de la tradition française et des
+            saveurs tunisiennes, pour offrir une expérience unique mêlant
+            raffinement et générosité.
+          </p>
+          <ul class="about-list">
+            <li>✦ Ingrédients frais et de saison</li>
+            <li>✦ Préparations 100% artisanales</li>
+            <li>✦ Recettes sans conservateurs</li>
+          </ul>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="visual-circle">🌸</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-title">Rose Sucrée</h3>
+        <p>Pâtisserie &amp; salon de thé<br>La Manouba, Tunisie</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Horaires</h3>
+        <ul class="footer-list">
+          <li>Lun — Ven : 08h00 · 20h00</li>
+          <li>Samedi : 09h00 · 22h00</li>
+          <li>Dimanche : 09h00 · 18h00</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Contact</h3>
+        <ul class="footer-list">
+          <li>📞 +216 71 000 000</li>
+          <li>✉️ contact@rosesucree.tn</li>
+          <li>📍 Avenue Habib Bourguiba</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026–2027 · Elaa Ameri · ESEN La Manouba</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
